@@ -7,7 +7,7 @@ import Reviews from './pages/Reviews';
 
 function App() {
   return (
-    <Router basename="/pakikicafe">
+    <Router>
       <div className="app">
         <Routes>
           <Route path="/" element={<Home />} />
